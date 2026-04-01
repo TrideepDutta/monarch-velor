@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Events — Monarch Velour</title>
+    <link rel="icon" href="./assets/logo.png" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body data-page="events">
+    <header class="site-header" data-elevate><div class="container header-inner"><a class="brand" href="./index.html"><img class="brand-logo" src="./assets/logo.png" alt="Monarch Velour logo" /><span class="brand-name">Monarch Velour</span></a><nav class="nav"><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links"><span class="sr-only">Open menu</span><span class="nav-toggle-bars"></span></button><div id="nav-links" class="nav-links"><a href="./index.html" data-nav="home">Home</a><a href="./about.html" data-nav="about">About</a><a href="./new-launch.html" data-nav="new">Newly launched</a><a href="./events.html" data-nav="events">Events</a><a href="./catalog.html" data-nav="catalog">Catalog</a><a href="./contact.html" data-nav="contact">Contact</a></div></nav><button class="icon-button" type="button" data-open-cart><span>🛍</span><span class="badge" data-cart-count>0</span></button></div></header>
+    <main>
+      <section class="section page-hero"><div class="container page-hero-card reveal"><div class="kicker">EVENTS</div><h1 class="hero-title">Meet Monarch Velour live.</h1><p class="muted">Pop-ups, style sessions, and launch experiences across digital and physical spaces.</p></div></section>
+      <section class="section"><div class="container events-grid"><article class="event card reveal"><div class="event-top"><div class="event-date"><div class="event-day">APR</div><div class="event-num">12</div></div><div><h3>Launch pop-up</h3><p class="muted">City showcase • 6–10 PM</p></div></div><p>First look at Drop 01 and in-person fit checks.</p><div class="event-actions"><button class="button small primary" type="button" data-rsvp="Launch pop-up">RSVP</button><button class="button small ghost" type="button" data-remind="Launch pop-up">Add reminder</button></div></article><article class="event card reveal"><div class="event-top"><div class="event-date"><div class="event-day">APR</div><div class="event-num">15</div></div><div><h3>Early-access window</h3><p class="muted">Online • 48 hours</p></div></div><p>Subscribers get access before the public drop.</p><div class="event-actions"><a class="button small primary" href="./contact.html">Join list</a><button class="button small ghost" type="button" data-remind="Early access">Add reminder</button></div></article><article class="event card reveal"><div class="event-top"><div class="event-date"><div class="event-day">APR</div><div class="event-num">22</div></div><div><h3>Style session</h3><p class="muted">Live stream • 7 PM</p></div></div><p>Collection styling and live Q&amp;A session.</p><div class="event-actions"><button class="button small primary" type="button" data-rsvp="Style session">RSVP</button><button class="button small ghost" type="button" data-remind="Style session">Add reminder</button></div></article></div></section>
+    </main>
+    <footer class="footer"><div class="container footer-inner"><div class="footer-brand"><img src="./assets/logo.png" class="footer-logo" alt="" /><div><div class="footer-name">Monarch Velour</div><div class="muted">© <span data-year></span> Monarch Velour.</div></div></div></div></footer>
+    <aside class="drawer" data-cart-drawer aria-hidden="true"><div class="drawer-backdrop" data-close-cart tabindex="-1"></div><div class="drawer-panel"><div class="drawer-head"><h2>Cart</h2><button class="icon-button" type="button" data-close-cart-btn>✕</button></div><div class="drawer-body"><div class="cart-items" data-cart-items></div><div class="empty muted" data-cart-empty>Your cart is empty.</div></div><div class="drawer-foot"><div class="totals"><div class="muted">Subtotal</div><div class="total" data-cart-subtotal>$0</div></div><button class="button primary full" type="button" data-checkout>Checkout</button><button class="button ghost full" type="button" data-clear-cart>Clear cart</button></div></div></aside>
+    <div class="toast" data-toast role="status" aria-live="polite"></div>
+    <script src="./app.js" defer></script>
+  </body>
+</html>

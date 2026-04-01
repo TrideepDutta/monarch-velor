@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Newly Launched — Monarch Velour</title>
+    <link rel="icon" href="./assets/logo.png" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body data-page="new">
+    <header class="site-header" data-elevate><div class="container header-inner"><a class="brand" href="./index.html"><img class="brand-logo" src="./assets/logo.png" alt="Monarch Velour logo" /><span class="brand-name">Monarch Velour</span></a><nav class="nav"><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links"><span class="sr-only">Open menu</span><span class="nav-toggle-bars"></span></button><div id="nav-links" class="nav-links"><a href="./index.html" data-nav="home">Home</a><a href="./about.html" data-nav="about">About</a><a href="./new-launch.html" data-nav="new">Newly launched</a><a href="./events.html" data-nav="events">Events</a><a href="./catalog.html" data-nav="catalog">Catalog</a><a href="./contact.html" data-nav="contact">Contact</a></div></nav><button class="icon-button" type="button" data-open-cart><span>🛍</span><span class="badge" data-cart-count>0</span></button></div></header>
+    <main>
+      <section class="section page-hero"><div class="container page-hero-card reveal"><div class="kicker">DROP 01</div><h1 class="hero-title">The Signature Edit is live.</h1><p class="muted">Explore hoodies, sets, and tees with velour-soft textures and minimal brand language.</p><div class="hero-actions"><a class="button primary" href="./catalog.html">Shop now</a><button class="button ghost" type="button" data-open-size-guide>Size guide</button></div></div></section>
+      <section class="section section-alt"><div class="container new-cards"><article class="feature reveal"><div class="feature-media" data-placeholder="studio"></div><div class="feature-body"><h3>Monochrome essentials</h3><p class="muted">Versatile colors for effortless combinations.</p></div></article><article class="feature reveal"><div class="feature-media" data-placeholder="detail"></div><div class="feature-body"><h3>Tailored comfort</h3><p class="muted">Relaxed feel with structured silhouettes.</p></div></article></div></section>
+    </main>
+    <footer class="footer"><div class="container footer-inner"><div class="footer-brand"><img src="./assets/logo.png" class="footer-logo" alt="" /><div><div class="footer-name">Monarch Velour</div><div class="muted">© <span data-year></span> Monarch Velour.</div></div></div></div></footer>
+    <dialog class="modal" data-size-modal><form method="dialog" class="modal-inner"><button class="icon-button modal-close" value="cancel">✕</button><h2>Size guide</h2><div class="table-wrap"><table class="table"><thead><tr><th>Size</th><th>Chest</th><th>Length</th><th>Sleeve</th></tr></thead><tbody><tr><td>S</td><td>36–38"</td><td>26"</td><td>24"</td></tr><tr><td>M</td><td>39–41"</td><td>27"</td><td>25"</td></tr><tr><td>L</td><td>42–44"</td><td>28"</td><td>26"</td></tr><tr><td>XL</td><td>45–47"</td><td>29"</td><td>27"</td></tr></tbody></table></div><menu class="modal-actions"><button class="button primary full" value="cancel">Done</button></menu></form></dialog>
+    <aside class="drawer" data-cart-drawer aria-hidden="true"><div class="drawer-backdrop" data-close-cart tabindex="-1"></div><div class="drawer-panel"><div class="drawer-head"><h2>Cart</h2><button class="icon-button" type="button" data-close-cart-btn>✕</button></div><div class="drawer-body"><div class="cart-items" data-cart-items></div><div class="empty muted" data-cart-empty>Your cart is empty.</div></div><div class="drawer-foot"><div class="totals"><div class="muted">Subtotal</div><div class="total" data-cart-subtotal>$0</div></div><button class="button primary full" type="button" data-checkout>Checkout</button><button class="button ghost full" type="button" data-clear-cart>Clear cart</button></div></div></aside>
+    <div class="toast" data-toast role="status" aria-live="polite"></div>
+    <script src="./app.js" defer></script>
+  </body>
+</html>
